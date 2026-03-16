@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Practic_Parametr", "Practic_Parametr\Practic_Parametr.csproj", "{47A5C7F5-FACC-4E66-9422-E7BFD6200396}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Z_2", "Z_2\Z_2.csproj", "{665211E2-200B-41BA-BF92-88AD5B533377}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Z_3", "Z_3\Z_3.csproj", "{B66A8A2C-79EF-481F-B48A-1E17D2E1F6A3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{47A5C7F5-FACC-4E66-9422-E7BFD6200396}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{47A5C7F5-FACC-4E66-9422-E7BFD6200396}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{47A5C7F5-FACC-4E66-9422-E7BFD6200396}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{47A5C7F5-FACC-4E66-9422-E7BFD6200396}.Release|Any CPU.Build.0 = Release|Any CPU
+		{665211E2-200B-41BA-BF92-88AD5B533377}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{665211E2-200B-41BA-BF92-88AD5B533377}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{665211E2-200B-41BA-BF92-88AD5B533377}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{665211E2-200B-41BA-BF92-88AD5B533377}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B66A8A2C-79EF-481F-B48A-1E17D2E1F6A3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B66A8A2C-79EF-481F-B48A-1E17D2E1F6A3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B66A8A2C-79EF-481F-B48A-1E17D2E1F6A3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B66A8A2C-79EF-481F-B48A-1E17D2E1F6A3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6AE1120B-BAF3-42EB-9586-1B546EF64D5F}
+	EndGlobalSection
+EndGlobal
